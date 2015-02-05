@@ -15,7 +15,7 @@ The installation will consist of
 
 ### Create installation directory
 
-The following commands refers to the release (release 1.0.1). 
+The following commands refers to the release (release 1.0.2). 
 It is suggested to double check to make sure to download always the latest release from [https://github.com/renatodelgaudio/renatodelgaudio.github.io/tree/master/IpUpdaterReleases](https://github.com/renatodelgaudio/renatodelgaudio.github.io/tree/master/IpUpdaterReleases)
 
 The following commands are executed as root but this is not a requirement.
@@ -24,8 +24,8 @@ The following commands are executed as root but this is not a requirement.
 
     sudo su
     mkdir /opt/awsupdate
-    wget https://github.com/renatodelgaudio/renatodelgaudio.github.io/blob/master/IpUpdaterReleases/1.0.1/IpUpdater-1.0.1-linux-mac-package.tar.gz?raw=true
-    tar xvfz IpUpdater-1.0.1-linux-mac-package.tar.gz\?raw\=true
+    wget https://github.com/renatodelgaudio/renatodelgaudio.github.io/blob/master/IpUpdaterReleases/1.0.2/IpUpdater-1.0.2-linux-mac-package.tar.gz?raw=true
+    tar xvfz IpUpdater-1.0.2-linux-mac-package.tar.gz\?raw\=true
 
 **Configure aws.properties**
 
