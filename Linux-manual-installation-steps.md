@@ -15,7 +15,7 @@ The installation will consist of
 
 ### Create installation directory
 
-The following commands refers to the release (release 1.0.2). 
+The following commands refers to the release (release 1.0.3). 
 It is suggested to double check to make sure to download always the latest release from [https://github.com/renatodelgaudio/renatodelgaudio.github.io/tree/master/IpUpdaterReleases](https://github.com/renatodelgaudio/renatodelgaudio.github.io/tree/master/IpUpdaterReleases)
 
 The following commands are executed as root but this is not a requirement.
